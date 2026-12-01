@@ -1,16 +1,11 @@
-*Intuz — Your automation partner, one workflow at a time.*
-
-<p align="center">
-  <picture>
-    <img alt="Banner Image" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
-  </picture>
-</p>
-
-[Intuz](https://www.intuz.com) helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch.
-
-[N8N Creator](https://n8n.io/creators/intuz/) · [Generative AI Development Services](https://www.intuz.com/generative-ai-development/) · [AI Consulting](https://www.intuz.com/ai-transformation-services/) · [For Custom Workflow Automation](https://www.intuz.com/get-started/)
-
 # Send pre-meeting Slack briefings using Google Calendar, Notion, GitHub, and Jira
+
+Automatically pull context from Google Calendar, Notion, GitHub, and Jira ahead of a scheduled meeting and post a briefing to Slack. Walk in prepared, every time.
+
+**Import this workflow:** [n8n.io template](https://n8n.io/workflows/13224-send-pre-meeting-slack-briefings-using-google-calendar-notion-github-and-jira/) · [workflow.json](workflow.json)  
+**Built by [Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)**, n8n Creator. Need it customized? [Talk to us](https://www.intuz.com/get-started/).
+
+![Send pre-meeting Slack briefings using Google Calendar, Notion, GitHub, and Jira workflow in the n8n editor](workflow-canvas.png)
 
 This n8n template from Intuz provides a complete and automated solution for preparing and delivering context-rich briefings directly to attendees before every meeting.
 
@@ -115,15 +110,22 @@ Beforehand — it's a pre-meeting briefing tool. It pulls context from Google Ca
 
 See all of Intuz's free n8n templates: https://www.intuz.com/n8n-workflow-automation-templates/
 
-## Connect with us
+## About Intuz
 
-Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate. 
+<p align="center">
+  <img alt="Intuz: your automation partner, one workflow at a time" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
+</p>
 
-* **Website:** https://www.intuz.com/
-* **Email:** [getstarted@intuz.com](mailto:getstarted@intuz.com)
-* **LinkedIn:** https://www.linkedin.com/company/intuz/
-* **Get Started:** https://n8n.partnerlinks.io/intuz
+Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate.
 
-## For Custom Workflow Automation
+- [Free n8n workflow templates from Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)
+- [Intuz on n8n.io](https://n8n.io/creators/intuz/)
+- [Workflow automation services](https://www.intuz.com/workflow-automation-services/)
+- [AI consulting company](https://www.intuz.com/ai-transformation-services/)
+- [Try n8n Cloud](https://n8n.partnerlinks.io/intuz)
+- Email: [getstarted@intuz.com](mailto:getstarted@intuz.com)
+- LinkedIn: [linkedin.com/company/intuz](https://www.linkedin.com/company/intuz/)
 
-[Click here - Get Started](https://www.intuz.com/get-started/)
+## Need a custom workflow?
+
+[Talk to Intuz about a custom n8n or AI workflow](https://www.intuz.com/get-started/)
